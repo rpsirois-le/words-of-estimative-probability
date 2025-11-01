@@ -1,6 +1,6 @@
 # Words of Estimative Probability (Python)
 
-A small Python tool that brings Sherman Kent’s 1951 *Words of Estimative Probability* to life. It extracts clauses from text and labels them with classic probability terms like "Probable" or "Almost Certain."
+A small Python tool that brings Sherman Kent’s 1964 *Words of Estimative Probability* to life. It extracts clauses from text and labels them with classic probability terms like "Probable" or "Almost Certain."
 
 Full credit to Sherman Kent: [https://www.cia.gov/readingroom/docs/CIA-RDP93T01132R000100020036-3.pdf](https://www.cia.gov/readingroom/docs/CIA-RDP93T01132R000100020036-3.pdf).
 
